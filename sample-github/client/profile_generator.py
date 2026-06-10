@@ -277,7 +277,9 @@ def generate_profile(answers: OnboardingAnswers) -> str:
     )
     sections.append("- Answer No only when clearly absent from resume.")
     sections.append(
-        "- Qualification, degree, certification, licence, and field-of-study questions require exact evidence; do not treat a Business/Sustainability qualification as ICT, computer science, engineering, accounting, legal, medical, or safety."
+        "- Qualification, degree, certification, licence, and field-of-study questions require exact evidence: "
+        "a credential in one field does NOT count as a qualification in a different field. "
+        "Answer Yes only when the resume or profile explicitly names that exact credential, major, or field."
     )
 
     # YEARS OF EXPERIENCE
